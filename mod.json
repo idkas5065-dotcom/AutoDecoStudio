@@ -1,0 +1,31 @@
+{
+	"geode": "4.6.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "tuusuario.autodeco-studio",
+	"name": "AutoDeco Studio",
+	"version": "v1.0.0",
+	"developer": "TuUsuario",
+	"description": "Decora tu nivel automaticamente: 59 temas, motor procedural y UI pulida.",
+	"tags": ["editor", "enhancement", "utility"],
+	"settings": {
+		"custom-ids": {
+			"type": "string",
+			"name": "IDs de deco personalizados",
+			"description": "IDs de objetos de decoracion separados por coma (ej: 18,19,211). Se mezclan con los predeterminados. Todo lo que no sea decoracion se descarta automaticamente.",
+			"default": ""
+		},
+		"max-objects": {
+			"type": "int",
+			"name": "Maximo de objetos por generacion",
+			"description": "Limite de seguridad para no matar el rendimiento del editor.",
+			"default": 3000,
+			"min": 100,
+			"max": 20000
+		}
+	}
+}
